@@ -26,6 +26,9 @@ import imgGaming from "../assets/images/gaming.jpg";
 import imgGlasses from "../assets/images/sunglasses.jpg";
 import imgBag from "../assets/images/bag.jpg";
 import imgCosmetics from "../assets/images/cosmetics.jpg";
+import imgMcbook from "../assets/images/mcbook.png";
+import imgSpeaker from "../assets/images/speaker.png";
+import imgWide from "../assets/images/wide.png";
 
 const CATEGORIES = [
   { id: "all", label: "All" },
@@ -214,19 +217,19 @@ export function Home({ onOpenCart }: HomeProps) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 mb-0 px-4 md:px-0">
             {[
               {
-                name: "MacBook Air M3",
+                name: imgMcbook,
                 img: "/src/assets/images/mcbook.png",
                 glow: "from-blue-200 via-indigo-100 to-white",
                 spotlight: "rgba(56, 189, 248, 0.25)",
               },
               {
-                name: "Smart Speaker",
+                name: imgSpeaker,
                 img: "/src/assets/images/speaker.png",
                 glow: "from-purple-200 via-fuchsia-100 to-white",
                 spotlight: "rgba(168, 85, 247, 0.25)",
               },
               {
-                name: "Wide Monitor",
+                name: imgWide,
                 img: "/src/assets/images/wide.png",
                 glow: "from-cyan-200 via-emerald-100 to-white",
                 spotlight: "rgba(34, 211, 238, 0.25)",
