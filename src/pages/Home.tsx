@@ -17,6 +17,15 @@ import { ProductCard } from "../components/ProductCard";
 import { ProductSkeleton } from "../components/ProductSkeleton";
 import { Hero } from "../components/Hero";
 import { Footer } from "../components/Footer";
+// IMAGES
+import img15 from "../assets/images/15.png";
+import imgSneakers from "../assets/images/sneaker.jpeg";
+import imgNecklace from "../assets/images/necklace.jpg";
+import imgWatch from "../assets/images/watch.jpeg";
+import imgGaming from "../assets/images/gaming.jpg";
+import imgGlasses from "../assets/images/sunglasses.jpg";
+import imgBag from "../assets/images/bag.jpg";
+import imgCosmetics from "../assets/images/cosmetics.jpg";
 
 const CATEGORIES = [
   { id: "all", label: "All" },
@@ -331,14 +340,14 @@ export function Home({ onOpenCart }: HomeProps) {
 
             <div className="relative z-10 px-4 py-5 md:px-10 md:py-8 flex flex-wrap justify-center items-start gap-4 md:gap-8">
               {[
-                { name: "iPhone 15", img: "/src/assets/images/15.png" },
-                { name: "Sneakers", img: "/src/assets/images/sneaker.jpeg" },
-                { name: "Necklace", img: "/src/assets/images/necklace.jpg" },
-                { name: "Watch", img: "/src/assets/images/watch.jpeg" },
-                { name: "Gaming", img: "/src/assets/images/gaming.jpg" },
-                { name: "Glasses", img: "/src/assets/images/sunglasses.jpg" },
-                { name: "Bags", img: "/src/assets/images/bag.jpg" },
-                { name: "Cosmetics", img: "/src/assets/images/cosmetics.jpg" },
+                { name: "iPhone 15", img: img15 },
+                  { name: "Sneakers", img: imgSneakers },
+                  { name: "Necklace", img: imgNecklace },
+                  { name: "Watch", img: imgWatch },
+                  { name: "Gaming", img: imgGaming },
+                  { name: "Glasses", img: imgGlasses },
+                  { name: "Bags", img: imgBag },
+                  { name: "Cosmetics", img: imgCosmetics },
               ].map((item, i) => (
                 <div
                   key={i}
